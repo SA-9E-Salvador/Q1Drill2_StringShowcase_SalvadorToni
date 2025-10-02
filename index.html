@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Drill 2: Working on Strings</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+        background: linear-gradient(120deg, #2e004f, #8000ff);
+        color: #f3e6ff;
+      }
+      h1 {
+        color: #d580ff;
+        text-align: center;
+        text-shadow: 0 0 6px #400060;
+      }
+      label {
+        margin-top: 10px;
+        display: block;
+        font-weight: bold;
+        color: #e0b3ff;
+      }
+      input {
+        margin-top: 5px;
+        padding: 10px;
+        display: block;
+        width: 100%;
+        border: 1px solid #b84dff;
+        border-radius: 6px;
+        background-color: #3d0066;
+        color: #f3e6ff;
+      }
+      input:focus {
+        outline: none;
+        border-color: #cc80ff;
+        box-shadow: 0 0 6px #cc80ff;
+      }
+      button {
+        margin-top: 15px;
+        padding: 12px;
+        display: block;
+        width: 100%;
+        background: linear-gradient(90deg, #8000ff, #b84dff);
+        color: #ffffff;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 16px;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+      button:hover {
+        background: linear-gradient(90deg, #6600cc, #9933ff);
+        box-shadow: 0 0 12px #cc80ff;
+        transform: scale(1.03);
+      }
+      #output {
+        margin-top: 20px;
+        white-space: pre-wrap;
+        background: #33004d;
+        padding: 15px;
+        border-radius: 6px;
+        border: 1px solid #b84dff;
+        color: #f3e6ff;
+      }
+    </style>
+  </head>
+  <body>
+
+    <h1>📇 String Showcase: My Basic Info</h1>
+
+    <label for="name">Name:</label>
+    <input id="name" type="text" />
+
+    <label for="age">Age:</label>
+    <input id="age" type="number" />
+
+    <label for="school">School:</label>
+    <input id="school" type="text" />
+
+    <button id="submit-btn">Generate Message</button>
+
+    <div id="output"></div>
+
+    <py-config>
+      [[fetch]]
+      files = ["main.py"]
+    </py-config>
+
+    <script type="py" src="./main.py"></script>
+
+  </body>
+</html>
